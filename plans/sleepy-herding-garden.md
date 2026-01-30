@@ -23,7 +23,7 @@ pocket-bomber/
 │   ├── player.lua           # Player entity with animation
 │   ├── enemy.lua            # Enemy AI
 │   ├── bomb.lua             # Bomb with fuse timing
-│   ├── explosion.lua        # Cross-shaped explosions
+│   ├── explosion.lua        # Cross propagation, damage timing
 │   ├── particle.lua         # Visual effects system
 │   ├── ui.lua               # HUD, menus, banners
 │   └── states/
