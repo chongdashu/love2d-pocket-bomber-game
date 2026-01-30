@@ -1,0 +1,23 @@
+# Build artifacts
+*.love
+*.exe
+*.app/
+*.zip
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor files
+*.swp
+*.swo
+.vscode/
+.idea/
+*.sublime-*
+
+# Temporary files
+*.log
+.tmp/
+
+# Love2D save data (during testing)
+saves/
